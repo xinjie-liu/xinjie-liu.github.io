@@ -5,7 +5,7 @@
 
 - title: Multi-Fidelity Policy Gradients Stabilize Data-Scarce Reinforcement Learning
   authors: Xinjie Liu, Ruihan Zhao, Anirban Chaudhuri, Cyrus Neary, Ufuk Topcu, David Fridovich-Keil
-  venue: Under review. Accepted at the CoRL 2026 Workshop on Roadmap to Sample-Efficient Real-World Reinforcement Learning
+  venue: arXiv preprint. Accepted at the CoRL 2026 Workshop on Roadmap to Sample-Efficient Real-World Reinforcement Learning
   year: 2026
   image: /assets/img/optimized/pub-mfpg-ppo.gif
   url: https://xinjie-liu.github.io/mfpg-ppo/
@@ -15,8 +15,8 @@
 
 - title: Horizon-Scalable Q-Learning
   authors: Haoran Xu, Pragya Srivastava, Xinjie Liu, Siddhant Agarwal, Amy Zhang
-  venue: Under review
-  year: 2026
+  venue: International Conference on Learning Representations (ICLR)
+  year: 2027
   image: /assets/img/optimized/pub-hsql.gif
   url: https://ryanxhr.github.io/hql/
   links:
